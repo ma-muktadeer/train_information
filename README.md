@@ -1,95 +1,64 @@
-# Train Matrix
+# Train Information — Bangladesh
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.9.
+Train information and seat availability web app built with **Angular** and **TypeScript** by [M A MUKTADEER](https://github.com/ma-muktadeer), Senior Full Stack Engineer in Dhaka, Bangladesh.
 
-## Development server
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-To start a local development server, run:
+## Features
+
+- 🔐 Login page
+- 🔍 Train searching
+- 🚆 Train list and schedule details
+- 💺 Seat list / seat availability views
+
+## Screenshots
+
+### Login Page
+<img src="src/assets/sc/login.png" height="250" alt="Login page" />
+
+### Train Searching Page
+<img src="src/assets/sc/search.png" height="250" alt="Train searching page" />
+
+### Train List Page
+<img src="src/assets/sc/tr-search.png" height="250" alt="Train list page" />
+
+### Train Schedule Page
+<img src="src/assets/sc/s-dt1.png" height="250" alt="Train schedule" />
+<img src="src/assets/sc/s-dt2.png" height="250" alt="Train schedule details" />
+
+### Train Seat List Page
+<img src="src/assets/sc/seat1.png" height="250" alt="Seat list" />
+<img src="src/assets/sc/seat2.png" height="250" alt="Seat availability" />
+<img src="src/assets/sc/seat3.png" height="250" alt="Seat details" />
+
+## Tech Stack
+
+- **Angular**
+- **TypeScript**
+- **HTML5 / CSS3**
+
+## Getting Started
 
 ```bash
+git clone https://github.com/ma-muktadeer/train_information.git
+cd train_information
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open http://localhost:4200/ in your browser.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Build
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Author
 
-## Running unit tests
+**M A MUKTADEER** — Senior Full Stack Engineer (Java, Spring Boot, Angular, Flutter)
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-
-## Some application screenshots
-### 1. Login Page
-
-- **1**: <img src="src/assets/sc/login.png" height="250">
-
-
-### 2. Train Searching Page
-
-- **1**: <img src="src/assets/sc/search.png" height="250">
-
-
-### 3. Train List Page
-
-- **1**: <img src="src/assets/sc/tr-search.png" height="250">
-
-
-### 4. Train Schedule Page
-
-| **1** | **2** |
-|-------|-------|
-| <img src="src/assets/sc/s-dt1.png" height="250"> | <img src="src/assets/sc/s-dt2.png" height="250"> |
-
-
-### 5. Train Seat List Page
-
-| **1** | **2** |
-|-------|-------|
-| <img src="src/assets/sc/seat1.png" height="250"> | <img src="src/assets/sc/seat2.png" height="250"> |
-
-| **3** |
-|-------|
-| <img src="src/assets/sc/seat3.png" height="250"> |
-
-
-
+- GitHub: https://github.com/ma-muktadeer
+- LinkedIn: https://www.linkedin.com/in/ma-muktadeer/
+- Portfolio: https://muktadeercv.vercel.app
